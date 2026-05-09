@@ -1,0 +1,23 @@
+.app {
+  display: flex;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.app-content {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: inset 0 0 50px rgba(0,0,0,.1);
+  transition: margin-left .4s, width .2s;
+}
+
+.app-content.has-sidebar {
+  margin-left: var(--sidebar-width);
+}

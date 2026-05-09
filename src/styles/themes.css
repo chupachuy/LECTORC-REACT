@@ -1,0 +1,25 @@
+.theme-light {
+  --bg: #ffffff;
+  --text: #1f2937;
+  --link: #1d4ed8;
+}
+
+.theme-sepia {
+  --bg: #f4ecd8;
+  --text: #4f3e2f;
+  --link: #6b4f2a;
+}
+
+.theme-dark {
+  --bg: #121212;
+  --text: #e6e6e6;
+  --link: #8ab4ff;
+}
+
+body.theme-sepia {
+  background: #d4c9a8;
+}
+
+body.theme-dark {
+  background: #1a1a1a;
+}

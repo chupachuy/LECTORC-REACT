@@ -1,0 +1,74 @@
+@font-face {
+  font-family: 'fontello';
+  src: url('/font/fontello.eot?60518104');
+  src: url('/font/fontello.eot?60518104#iefix') format('embedded-opentype'),
+       url('/font/fontello.woff?60518104') format('woff'),
+       url('/font/fontello.ttf?60518104') format('truetype'),
+       url('/font/fontello.svg?60518104#fontello') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+:root {
+  --font-size: 100%;
+  --font-family: Georgia, serif;
+  --bg: #ffffff;
+  --text: #1f2937;
+  --link: #1d4ed8;
+  --sidebar-bg: #f5f5f5;
+  --sidebar-width: 320px;
+  --titlebar-height: 48px;
+  --progress-height: 36px;
+  --color-yellow: #ffe36d;
+  --color-green: #9ad8a0;
+  --color-blue: #9fcfff;
+  --color-pink: #f3a9c2;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #4e4e4e;
+  overflow: hidden;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+[class^="icon-"]:before,
+[class*=" icon-"]:before {
+  font-family: "fontello";
+  font-style: normal;
+  font-weight: normal;
+  display: inline-block;
+  text-decoration: inherit;
+  width: 1em;
+  margin-right: .2em;
+  text-align: center;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1em;
+  margin-left: .2em;
+}
+
+.icon-menu:before { content: '\e801'; }
+.icon-cog:before { content: '\e802'; }
+.icon-resize-full:before { content: '\e803'; }
+.icon-cancel-circled:before { content: '\e804'; }
+.icon-bookmark:before { content: '\e805'; }
+.icon-bookmark-empty:before { content: '\e806'; }
+.icon-search:before { content: '\e80d'; }
+.icon-edit:before { content: '\e80e'; }
+.icon-list-1:before { content: '\e80f'; }
+.icon-right:before { content: '\e810'; }
+.icon-book:before { content: '\e811'; }
